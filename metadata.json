@@ -1,0 +1,8 @@
+{
+  "name": "Copy of LabNet dz - Centralisation des Laboratoires d'Algérie ",
+  "description": "Plateforme unifiée pour la recherche de laboratoires, la prise de rendez-vous et la consultation de résultats d'analyses médicales en Algérie.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
